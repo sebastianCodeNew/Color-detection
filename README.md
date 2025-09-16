@@ -113,4 +113,4 @@ The project is structured to be modular and easy to understand.
 
 ![Demo Screenshot](hsv.png)
 
-![Demo Screenshot](docs/demo.png)
+![Demo Screenshot](yolo.png)
