@@ -23,7 +23,7 @@ Key features include real-time video processing, screenshot and video recording 
 
    ```bash
    git clone https://github.com/sebastianCodeNew/Color-detection
-   cd Color-Detection
+   cd Color-detection
    ```
 2. **Create and Activate a Virtual Environment**
    It is highly recommended to use a virtual environment to avoid conflicts with other Python projects.
