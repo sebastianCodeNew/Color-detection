@@ -22,7 +22,7 @@ Key features include real-time video processing, screenshot and video recording 
 1. **Clone the Repository**
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/sebastianCodeNew/Color-detection
    cd Color-Detection
    ```
 2. **Create and Activate a Virtual Environment**
